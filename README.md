@@ -1,10 +1,4 @@
-Here's a concise and structured **README** summary based on your request:
-
----
-
-# 📈 S\&P 500 Stock-Picking Project
-
-### Overview
+# S\&P 500 Stock-Picking Project
 
 This project explores stock selection within the S\&P 100 by applying two classification methods—Naive Bayes and Classification Tree—to label stocks as “Good” or “Bad” based on engineered financial indicators. Using historical stock data and derived features such as returns, volatility, and momentum, each model predicts the top 10 “Good” stocks. The selected stocks are then used to form two independent portfolios. Performance is evaluated through a Markowitz-style optimization to assess which model better supports stock selection under identical conditions.
 
